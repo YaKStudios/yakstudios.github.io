@@ -1,0 +1,1 @@
+function e(e){let t=e.target;return e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey||t.closest(`input, textarea, [contenteditable]`)||t!==document.body&&!t.closest(`.view`)||(e.key===`Enter`||e.key===` `)&&t.closest(`button`)?null:e.key}var t=e=>e.preventDefault();export{t as n,e as t};
